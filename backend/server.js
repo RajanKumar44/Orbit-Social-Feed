@@ -83,6 +83,11 @@ export async function makeApp(db) {
     const rows=await posts.find(q,{projection:{image:0}}).sort({_id:-1}).limit(9).toArray()
     res.json({items:rows.slice(0,8),next:rows.length>8?rows[7]._id:null})
   })
+  app.get('/api/posts/:id',async(req,res)=>{
+    const post=await posts.findOne({_id:id(req.params.id)},{projection:{image:0}})
+    requireValue(post,'Post unavailable',404)
+    res.json(post)
+  })
   app.use('/api',async(req,res,next)=>{
     const hash=digest((req.headers.authorization||'').replace(/^Bearer /,''))
     const user=await users.findOne({sessions:{$elemMatch:{hash,expires:{$gt:new Date()}}}},{projection:{handle:1}})
