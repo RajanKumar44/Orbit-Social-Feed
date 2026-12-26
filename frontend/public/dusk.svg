@@ -1,0 +1,18 @@
+<svg viewBox="0 0 800 350" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#332d8a"/><stop offset=".41" stop-color="#9678eb"/><stop offset=".73" stop-color="#ffad96"/><stop offset="1" stop-color="#ffda9c"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffefb5"/><stop offset="1" stop-color="#ff887a"/></linearGradient>
+<linearGradient id="land" x2="0" y2="1"><stop stop-color="#564591"/><stop offset="1" stop-color="#1d2256"/></linearGradient>
+<pattern id="stars" width="183" height="121" patternUnits="userSpaceOnUse"><path fill="#fff" d="M12 38h2v2h-2zM76 80h1v1h-1zM141 23h1v1h-1zM125 50h2v2h-2zM45 15h1v1h-1zM100 107h1v1h-1zM163 91h1v1h-1z"/></pattern>
+<path id="tree" d="M0 0l-5 24 3-2-7 19 5-3-10 22 9-6-12 22h34L5 54l9 6L4 38l5 3-7-19 3 2Z"/>
+<g id="forest"><use href="#tree"/><use href="#tree" transform="translate(19 22) scale(.8)"/><use href="#tree" transform="translate(39 3) scale(1.2)"/><use href="#tree" transform="translate(55 11) scale(.9)"/><use href="#tree" transform="translate(70 34) scale(.6)"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h800v350H0z"/><path fill="url(#stars)" d="M0 0h800v195H0z"/>
+<circle cx="517" cy="166" r="99" fill="url(#sun)"/><ellipse transform="rotate(-19 517 166)" cx="517" cy="166" rx="169" ry="23" stroke="#ffdfb0" stroke-width="2" fill="none"/>
+<path d="M42 142L225 68 75 134M596 88l126-49-113 47" fill="#ffefed" opacity=".8"/>
+<path fill="#ac72a1" d="M0 162l90 37 73-30 163 68 106-36 20 7 42-17 72 20 205-73 29 14v198H0z"/>
+<path fill="#7655a5" d="M0 195l79-41 63 36 60-8 109 54 53-9 35 23 71-24 36 8 67-34 36 6 47-46 70 17 74-48v221H0z"/>
+<path fill="url(#land)" d="M0 130l113 61 70 8 78 37 44 4 121 59 84-35 69-14 115-60 38 4 68-34v190H0z"/>
+<g fill="#252459"><use href="#forest" transform="translate(10 150)"/><use href="#forest" transform="translate(87 202) scale(.8)"/><use href="#forest" transform="translate(139 238) scale(.6)"/><use href="#forest" transform="translate(690 194)"/><use href="#forest" transform="translate(642 233) scale(.73)"/><path d="M0 201Q180 255 370 350H0M800 202Q630 247 381 350H800"/></g>
+<g fill="#14183c"><use href="#forest" transform="translate(5 149) scale(1.9)"/><use href="#forest" transform="translate(124 249)"/><use href="#forest" transform="translate(710 201) scale(1.65)"/><use href="#forest" transform="translate(624 275)"/><path d="M0 248Q131 263 290 350H0M800 246Q709 291 506 350H800"/></g>
+</svg>
